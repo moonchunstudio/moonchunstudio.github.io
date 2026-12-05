@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moonchun Studio</title>
+  <meta name="description" content="Moonchun Studio — ứng dụng Android nhỏ gọn, không làm phiền. Small apps · Sweet dreams.">
+  <link rel="icon" href="assets/logo-192.png">
+  <meta property="og:title" content="Moonchun Studio">
+  <meta property="og:description" content="Ứng dụng nhỏ, niềm vui lớn · Small apps · Sweet dreams">
+  <meta property="og:image" content="https://moonchunstudio.github.io/assets/hero.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --night: #1d2a55;
+      --night-deep: #141d3d;
+      --card: #24335f;
+      --line: #33447a;
+      --text: #fdf8ec;
+      --muted: #b9c3e4;
+      --moon: #ffc94a;
+      --star: #ff8fa3;
+      --mint: #6fd6c0;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--night-deep); }
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, var(--night) 0%, var(--night-deep) 100%);
+      color: var(--text);
+      font: 17px/1.6 "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    a { color: var(--moon); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+    header.hero { position: relative; }
+    header.hero img { display: block; width: 100%; height: auto; max-height: 560px; object-fit: cover; object-position: center 45%; }
+    nav.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0; }
+    nav.top .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; color: var(--text); }
+    nav.top .brand img { width: 36px; height: 36px; border-radius: 10px; }
+    nav.top .links { display: flex; gap: 18px; flex-wrap: wrap; font-weight: 600; }
+    nav.top .links a { color: var(--muted); }
+    section { padding: 48px 0 8px; }
+    h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.2; margin: 0 0 8px; font-weight: 800; }
+    h2 { font-size: 26px; margin: 0 0 6px; font-weight: 800; }
+    .en { color: var(--muted); font-size: .92em; }
+    .lead { font-size: 19px; max-width: 720px; }
+    .values { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 22px; }
+    .value { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; }
+    .value b { display: block; font-size: 18px; margin-bottom: 4px; }
+    .value .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; vertical-align: middle; }
+    .apps { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; margin-top: 22px; }
+    .app { display: flex; gap: 14px; align-items: flex-start; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px; }
+    .app img, .app .ph { width: 64px; height: 64px; border-radius: 16px; flex: none; }
+    .app .ph { display: grid; place-items: center; background: var(--line); color: var(--moon); font-weight: 800; font-size: 24px; }
+    .app h3 { margin: 0; font-size: 18px; line-height: 1.3; }
+    .app p { margin: 4px 0 6px; color: var(--muted); font-size: 15px; }
+    .app .meta { font-size: 14px; }
+    .badge { display: inline-block; font-size: 12px; font-weight: 800; color: var(--night-deep); background: var(--mint); border-radius: 999px; padding: 1px 10px; margin-left: 6px; vertical-align: 2px; }
+    .contact { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 22px; }
+    .contact a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; color: var(--text); }
+    .contact a:hover { border-color: var(--moon); text-decoration: none; }
+    .contact small { display: block; color: var(--muted); }
+    footer { padding: 48px 0 32px; color: var(--muted); font-size: 14px; }
+    @media (max-width: 560px) { nav.top .links { gap: 12px; font-size: 15px; } section { padding-top: 36px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="top">
+      <a class="brand" href="#"><img src="assets/logo-192.png" alt="">Moonchun Studio</a>
+      <div class="links">
+        <a href="#apps">Ứng dụng</a>
+        <a href="#contact">Liên hệ</a>
+        <a href="privacy/">Quyền riêng tư</a>
+      </div>
+    </nav>
+  </div>
+
+  <header class="hero">
+    <img src="assets/hero.webp" width="1600" height="900" alt="Moonchun Studio — Ứng dụng nhỏ, niềm vui lớn. Small apps · Sweet dreams.">
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h1>Ứng dụng nhỏ, niềm vui lớn</h1>
+      <p class="lead">Moonchun Studio làm ứng dụng Android gọn nhẹ cho người Việt: dễ dùng, chạy được khi không có mạng và tôn trọng quyền riêng tư của bạn.</p>
+      <p class="en">We make small, friendly Android apps that work offline and respect your privacy.</p>
+      <div class="values">
+        <div class="value"><b><span class="dot" style="background:var(--moon)"></span>Gọn và dễ dùng</b>Mỗi app làm tốt một việc, mở ra là dùng được ngay.</div>
+        <div class="value"><b><span class="dot" style="background:var(--star)"></span>Tôn trọng riêng tư</b>Dữ liệu ở trên điện thoại của bạn. Mỗi app có chính sách quyền riêng tư rõ ràng.</div>
+        <div class="value"><b><span class="dot" style="background:var(--mint)"></span>An toàn cho trẻ em</b>App cho bé không quảng cáo; mua hàng và liên kết ngoài nằm sau cổng phụ huynh.</div>
+      </div>
+    </section>
+
+    <section id="apps">
+      <h2>Ứng dụng <span class="en">· Apps</span></h2>
+      <div class="apps">
+        <article class="app"><img src="assets/apps/behocchuso.png" alt=""><div><h3>Bé Học Chữ &amp; Số <span class="badge">Mới</span></h3><p>Bé 3–6 tuổi học chữ cái và đếm số cùng Cú Bông.</p><div class="meta"><a href="privacy/behocchuso/">Quyền riêng tư</a></div></div></article>
+        <article class="app"><img src="assets/apps/chuaonline.png" alt=""><div><h3>Chùa Online</h3><p>Không gian lễ chùa và tu tập trên điện thoại.</p><div class="meta"><a href="privacy/chuaonline/">Quyền riêng tư</a></div></div></article>
+        <article class="app"><img src="assets/apps/lichamduong.png" alt=""><div><h3>Lịch Âm Dương</h3><p>Xem lịch âm, lịch dương và ngày lễ Việt Nam.</p><div class="meta"><a href="privacy/lichamduong/">Quyền riêng tư</a></div></div></article>
+        <article class="app"><img src="assets/apps/docscanner.png" alt=""><div><h3>Scan Giấy Tờ</h3><p>Quét giấy tờ thành ảnh và PDF ngay trên máy.</p><div class="meta"><a href="privacy/docscanner/">Quyền riêng tư</a></div></div></article>
+        <article class="app"><img src="assets/apps/quicknotedaily.png" alt=""><div><h3>Quick Note Daily</h3><p>Ghi chú nhanh mỗi ngày.</p><div class="meta"><a href="privacy/quicknotedaily/">Quyền riêng tư</a></div></div></article>
+        <article class="app"><img src="assets/apps/maytinh.png" alt=""><div><h3>Máy Tính Việt</h3><p>Máy tính gọn gàng cho việc tính toán hằng ngày.</p><div class="meta"><a href="privacy/maytinh/">Quyền riêng tư</a></div></div></article>
+        <article class="app"><div class="ph">V</div><div><h3>Vòng Quay Ngẫu Nhiên</h3><p>Quay vòng chọn món, chia đội, bốc số.</p><div class="meta"><a href="privacy/vongquay/">Quyền riêng tư</a></div></div></article>
+        <article class="app"><div class="ph">S</div><div><h3>Vườn Sắc Màu</h3><p>Tô màu thư giãn.</p><div class="meta"><a href="privacy/coloring/">Quyền riêng tư</a></div></div></article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Liên hệ <span class="en">· Contact</span></h2>
+      <p>Góp ý, báo lỗi hay cần hỗ trợ, hãy gửi email cho chúng tôi.</p>
+      <div class="contact">
+        <a href="mailto:moonchun.support@gmail.com"><b>Email</b><small>moonchun.support@gmail.com</small></a>
+        <a href="https://www.youtube.com/@moonchunstudio" rel="noopener"><b>YouTube</b><small>@moonchunstudio</small></a>
+        <a href="https://www.facebook.com/MoonChunStudio/" rel="noopener"><b>Facebook</b><small>MoonChunStudio</small></a>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Moonchun Studio · <a href="privacy/">Chính sách quyền riêng tư</a>
+    </footer>
+  </main>
+</body>
+</html>
